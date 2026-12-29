@@ -1,0 +1,54 @@
+BÁO CÁO KẾT QUẢ
+I. Nội dung đã được biết:
+Các mô hình phổ biến:
+Thác nước – Waterfall: Các giai đoạn được thực hiện tuần tự và không cho phép nhảy bước hay quay lại nếu sai, điều có nghĩa là sản phẩm của giai đoạn sau sẽ phụ thuộc vào chất lượng của sản phẩm trong giai đoạn trước.
+Xoắn ốc – Sprial: Các giai đoạn được lặp lại theo vòng, trong mỗi vòng sẽ đánh giá rủi ro của sản phẩm, mô hình này sẽ đặt Rủi ro lên làm ưu tiên và khắc phục các điểm yêu đó.
+Agile: Đây không phải là một mô hình có thể áp dụng để phát triển phần mềm, nó bản chất là tư duy nền tảng và không liên quan đến sản phẩm, tư duy này hướng đến Con người, Sản phẩm, Sự hợp tác và Khả năng thích nghi trong quá trình triển khai một sản phẩm phần mềm.
+Mô hình chữ V – V-Model: Về cơ bản, mô hình này khá giống Waterfall, nhưng tại mỗi giai đoạn sẽ được gắn với một bước Kiểm thử tại riêng giai đoạn đó, từ đó có thể kiểm thử và phát hiện điểm cần sửa ngay trong giai đoạn phát triển sản phẩm, tuy nhiên mô hình này cũng không thể quay ngược quá trình trong trường hợp kết quả của giai đoạn trước có vấn đề và gây ảnh hưởng đến toàn bộ giai đoạn sau của dự án.
+Scrum: Đây không phải là một mô hình có thê ráp dụng để phát triển phần mềm, nó bản chất là Khung để triển khai, phân chia, đánh giá công việc được chia đều thành từng giai đoạn riêng biệt và có yếu tố lặp lại
+Tiếp cận lặp – Iterative: Dự án được thực hiện qua nhiều vòng lặp, trong mỗi vòng lặp sẽ luôn lặp lại các bước Phân tích, Thiết kế, Cài đặt, Kiểm thử và cho ra sản phẩm hoàn thiện hơn phiên bản trước đó, điều đó có nghĩa là dự án có thể sửa lại các lổi thông qua các vòng lặp đó.
+Tăng trưởng – Incremental: Dự án ban đầu sẽ có các chức năng cốt lõi, và sản phẩm có thể sử dụng được, sau đó sẽ thêm dần các chức năng khác, các chức năng được đưa vào cũng phải đảm bảo có thể có một phiên bản chạy được mà có các chức năng cốt lõi ban đầu.
+RAD – Rapid application development: Mô hình này hướng đến việc có thể phát triển đồng thời song song các tính năng thay vì phải phụ thuộc vào tính năng trước đó mới có thể phát triển thêm.
+II. Các mô hình lựa chọn
+Bộ mô hình sử dụng:
+Tầng nền tảng, thuần tư duy và không liên quan đến sản phẩm: Nguyên tắc Agile.
+Tầng thứ 2: Bộ khung của Scrum để phân chia và thống nhất công việc, mục tiêu của một Chu kỳ
+Tầng thứ 3: Phương pháp sử dụng chính để thực hiện các mục tiêu đã đề ra từ Tầng 2: Tiếp cận lặp – Iterative
+Sơ đồ sau khi gọn lại (3 tầng + 2 vòng phản hồi)(Do AI tạo ra):
+[1] AGILE  — WHY (nền tảng, KHÔNG phải sản phẩm)
+    4 giá trị: người > quy trình | chạy được > tài liệu | hợp tác > hợp đồng | thích nghi > kế hoạch
+         │
+[2] SCRUM — WHO / WHAT / WHEN (khung thống nhất)
+    3 trách nhiệm · 3 artifact · 5 sự kiện · Definition of Done
+         │
+[3] ITERATIVE — HOW (bên trong MỖI SPRINT = 1 vòng lặp)
+    Lập kế hoạch → Phân tích → Thiết kế → Cài đặt/Test → Demo
+         │
+         ▼
+    INCREMENT (bản chạy được + SRS/SDD cập nhật + AI log)
+         │
+    ┌────┴─────────────────────────────────────────┐
+    ▼                                              ▼
+Sprint Review                              Sprint Retrospective
+Đối chiếu SẢN PHẨM với:                    Đối chiếu CÁCH LÀM/KHUNG với:
+ • Sprint Goal                              • Definition of Done
+ • Acceptance Criteria                      • Working Agreement (quy ước nhóm)
+ • Product Backlog ưu tiên                  • NhịpDaily, cách chia task, Git...
+    └──────────────┬───────────────────────────────┘
+                   ▼  phản hồi ngược (Adapt)
+      Cập nhật Product Backlog + tinh chỉnh khung Scrum → vào Sprint sau
+
+ 
+III. Lý do chọn Mô hình
+Phương pháp này phù hợp với nhóm có 6 thành viên
+Với nhóm 6 thành viên, có thể chia 1 người làm Project Owner kiêm công việc giấy tờ liên quan, 1 người làm Scrum Manager và có thể tham gia vào Developers, 4 người còn lại là Developers  và chỉ tập trung xây dựng dự án theo vai trò.
+Nên tránh để Project Owner kiêm công việc của một Developer vì thành viên này có thể xây dựng chức năng theo ý muốn và tư duy chủ quan.
+Quy trình phù hợp
+Agile là tư duy và Scrum là một cách để thực hiện tư duy đó, bên trong Scrum là các vòng lặp, hoàn toàn phù hợp với mô hình Iterative.
+Bằng cách làm theo mô hình Iterative, sản phẩm có thể kiểm thử và nhanh chóng phát hiện, phối hợp sửa lổi thông qua các vòng lặp và có sẵn một người có thể đánh giá chức năng và giao diện của sản phẩm.
+III. Lý do không lựa chọn các Mô hình khác
+Waterfall: mô hình này không thể quay ngược quá trình và giai đoạn sau phụ thuộc hoàn toàn vào giai đoạn trước, khó có thể sửa lổi hoặc sẽ phải mang theo lổi đó để cuối dự án.
+Sprial: mô hình này cần một chuyên gia hoặc một cá nhân đủ kinh nghiệm chuyên môn để phát hiện và đánh giá các rủi ro, tuy nhiên nhóm hiện tại chưa có đủ khả năng đáp ứng điều kiện này.
+V-Model: tương tự như nhược điểm của mô hình Waterfall.
+Increment: mô hình này có thể được áp dụng dưới dạng phương án dự phòng và có thể sử dụng thay thế cho Iterative trong một số giai đoạn thực hiện dự án.
+Rapid application development: yêu cầu thành viên có nghiệp vụ và chuyên môn cao, có thể hiểu hệ thống lớn ngay cả khi nó chưa rõ ràng, tuy nhiên nhóm hiện tại chưa có đủ khả năng  đáp ứng điều kiện này.
